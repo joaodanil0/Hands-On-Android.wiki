@@ -6,7 +6,7 @@
 
 Baseado no funcionamento do "emulator" do produto utilizado nos laboratórios de AOSP, pode-se identificar a seguinte máquina de estados:
 
-![MaquinaDeEstados](https://github.com/user-attachments/assets/42814fa4-0d24-4c34-af02-98f3d92558e3)
+![MaquinaDeEstados](https://github.com/user-attachments/assets/b860dda6-fdaf-4b77-95d4-887c27d5631d)
 
 Alunos responsáveis:
 * João Bezerra
